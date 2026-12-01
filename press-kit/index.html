@@ -1,0 +1,246 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{margin:0}img{max-width:100%}@page{size:1100px 1550px;margin:0}</style><meta property="og:title" content="Deception Industries Press Kit"><meta property="og:description" content="TroyTheDecoyX: a variety stream run like an office, where chat is the staff."><meta property="og:image" content="https://troythedecoyx.github.io/press-kit/img/trailer-thumb.jpg"><meta name="twitter:card" content="summary_large_image"></head><body><title>Deception Industries Press Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Audiowide&family=Exo+2:wght@500;700;800;900&display=swap">
+<style>
+/* Layout: one tall building. Hero lobby, then a floor directory like the elevator board, then what chat does, then the spec sheet. */
+:root {
+  --ink: #171621;       /* page ground, outlines */
+  --deep: #413e68;      /* panels */
+  --mid: #817bce;       /* secondary text, rules */
+  --lilac: #c7b9ff;     /* highlights */
+  --pale: #f4f2ff;      /* main text */
+  --gold: #f5b82e;      /* floor numbers, the one warm accent */
+  --panel: #1f1d2e;
+  --display: 'Audiowide', 'Exo 2', system-ui, sans-serif;
+  --body: 'Exo 2', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+body { background: var(--ink); color: var(--pale); font-family: var(--body); font-size: 17px; line-height: 1.55; font-weight: 500; }
+a { color: var(--lilac); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; text-wrap: balance; margin: 0; letter-spacing: 0.02em; }
+h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+.eyebrow { font-family: var(--display); font-size: 0.78rem; letter-spacing: 0.32em; color: var(--mid); text-transform: uppercase; }
+section { padding-block: clamp(48px, 7vw, 88px); }
+section + section { border-top: 2px solid var(--deep); }
+
+/* hero: the lobby */
+.hero { padding-block: clamp(40px, 6vw, 72px); background: radial-gradient(120% 90% at 80% 10%, #2a2740 0%, var(--ink) 60%); }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
+.hero-grid > * { min-width: 0; }
+.hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); line-height: 1.02; margin-block: 14px 18px; }
+.hero h1 span { display: block; color: var(--lilac); font-size: 0.4em; letter-spacing: 0.1em; margin-top: 12px; }
+.lede { font-size: 1.22rem; color: var(--lilac); font-weight: 700; max-width: 34ch; }
+.motto { margin-top: 14px; color: var(--mid); font-weight: 700; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 12px; border: 3px solid var(--pale); color: var(--pale); text-decoration: none; font-weight: 800; letter-spacing: 0.02em; }
+.btn.primary { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.btn:hover { transform: translateY(-1px); }
+.trailer { display: block; position: relative; border: 6px solid var(--pale); border-radius: 18px; overflow: hidden; box-shadow: 10px 10px 0 var(--deep); aspect-ratio: 16 / 9; max-width: 100%; }
+.trailer img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.trailer .play { position: absolute; right: 14px; bottom: 14px; background: var(--ink); color: var(--pale); border: 3px solid var(--pale); border-radius: 10px; padding: 7px 12px; font-family: var(--display); font-size: 0.85rem; letter-spacing: 0.12em; }
+
+/* the CEO */
+.about { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
+.about > * { min-width: 0; }
+.about .copy { display: grid; gap: 14px; max-width: 62ch; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
+.fact { border: 3px solid var(--deep); border-radius: 14px; padding: 14px 16px; background: var(--panel); }
+.fact b { display: block; font-family: var(--display); font-weight: 400; color: var(--gold); font-size: 0.78rem; letter-spacing: 0.22em; margin-bottom: 4px; }
+
+/* floor directory */
+.dir-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; margin-bottom: 28px; }
+.dir-head p { color: var(--mid); max-width: 52ch; }
+.floors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.floor { background: var(--panel); border: 4px solid var(--pale); border-radius: 18px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.floor figure { margin: 0; aspect-ratio: 16 / 9; max-width: 100%; border-bottom: 4px solid var(--pale); }
+.floor figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.floor .txt { padding: 16px 18px 18px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: start; }
+.num { grid-row: span 2; width: 54px; height: 54px; border-radius: 12px; background: var(--ink); border: 3px solid var(--deep); color: var(--gold); font-family: var(--display); font-size: 1.6rem; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+.floor p { color: #d8d2f5; }
+.roof { margin-top: 22px; display: flex; gap: 14px; align-items: center; border: 3px dashed var(--deep); border-radius: 16px; padding: 14px 18px; }
+.roof p { color: #d8d2f5; }
+
+/* chat runs the office */
+.perks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.perk { border-top: 4px solid var(--lilac); padding-top: 14px; display: grid; gap: 6px; align-content: start; }
+.perk p { color: #d8d2f5; }
+code { font-family: var(--body); font-weight: 800; color: var(--ink); background: var(--lilac); border-radius: 6px; padding: 1px 7px; font-size: 0.92em; white-space: nowrap; }
+
+/* under the hood */
+.hood { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
+.hood > * { min-width: 0; }
+.spec { margin-top: 24px; border: 3px solid var(--deep); border-radius: 16px; overflow: hidden; }
+.spec div { display: grid; grid-template-columns: 170px 1fr; gap: 14px; padding: 12px 16px; }
+.spec div + div { border-top: 2px solid var(--deep); }
+.spec dt { font-family: var(--display); color: var(--gold); font-size: 0.76rem; letter-spacing: 0.18em; text-transform: uppercase; padding-top: 3px; }
+.spec dd { margin: 0; color: #d8d2f5; }
+.vertical { border: 5px solid var(--pale); border-radius: 20px; overflow: hidden; box-shadow: 10px 10px 0 var(--deep); max-width: 340px; margin-inline: auto; }
+.vertical img { display: block; width: 100%; }
+.cap { margin-top: 12px; color: var(--mid); font-size: 0.9rem; text-align: center; }
+
+/* visit */
+.visit { text-align: left; display: grid; gap: 14px; }
+.visit .links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
+.visit .links a { display: grid; gap: 2px; padding: 14px 16px; border: 3px solid var(--deep); border-radius: 14px; text-decoration: none; color: var(--pale); background: var(--panel); }
+.visit .links a span { color: var(--mid); font-size: 0.88rem; overflow-wrap: anywhere; }
+.visit .links a b { font-family: var(--display); font-weight: 400; letter-spacing: 0.06em; }
+footer { padding-block: 28px 40px; color: var(--mid); font-size: 0.88rem; border-top: 2px solid var(--deep); }
+
+@media (max-width: 860px) {
+  .hero-grid, .about, .hood { grid-template-columns: 1fr; }
+  .perks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .visit .links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .floors, .perks, .facts, .visit .links { grid-template-columns: 1fr; }
+  .spec div { grid-template-columns: 1fr; gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  section, .floor, .perk, .spec div, .vertical { break-inside: avoid; }
+  .hero { background: var(--ink); }
+}
+</style>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Press kit · TroyTheDecoyX</div>
+      <h1>Deception Industries<span>Not what we appear to be.</span></h1>
+      <p class="lede">A variety stream run like an office, where chat is the staff.</p>
+      <p class="motto">Community first, chaos second.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://www.twitch.tv/videos/2945697219" target="_blank" rel="noopener">▶ Watch the trailer</a>
+        <a class="btn" href="https://www.twitch.tv/troythedecoyx" target="_blank" rel="noopener">Twitch</a>
+        <a class="btn" href="https://discord.gg/Mp9FaPXAgq" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+    <a class="trailer" href="https://www.twitch.tv/videos/2945697219" target="_blank" rel="noopener" aria-label="Watch the 41-second channel trailer on Twitch">
+      <img src="img/trailer-thumb.jpg" alt="Channel trailer thumbnail: Take the tour of Deception Industries">
+      <span class="play">0:41 TRAILER</span>
+    </a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">Meet the CEO</div>
+      <h2 style="margin-top:10px">Hey, I'm Troy.</h2>
+    </div>
+    <div class="copy">
+      <p>Around here you can call me TroyTheDecoyX. Deception Industries is my cozy corner of the internet, where the vibes stay high, the chaos stays fun, and everyone's part of the crew.</p>
+      <p>I'm a variety streamer who loves trying new games and hanging out with chat. The twist: the whole stream is a pretend company. You clock in when you arrive, you get paid for being there, and you have real say in what happens to me on screen.</p>
+      <p>I built the office myself, floor by floor, so this kit is part channel intro and part show-and-tell.</p>
+      <div class="facts">
+        <div class="fact"><b>Streams</b>Variety: shooters, battle royales and whatever chat dares me to try</div>
+        <div class="fact"><b>Vibe</b>Cozy, chaotic, and everyone gets a desk</div>
+        <div class="fact"><b>Where</b>Live on Twitch, with the crew in Discord between shifts</div>
+        <div class="fact"><b>Avatar</b>A PNGTuber CEO who talks when I talk</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="dir-head">
+      <div>
+        <div class="eyebrow">Building directory</div>
+        <h2 style="margin-top:10px">Tour the building</h2>
+      </div>
+      <p>Each part of the stream is its own floor. Switching scenes means riding the elevator: the doors close, the counter ticks up, and the doors open on the next room.</p>
+    </div>
+    <div class="floors">
+      <article class="floor">
+        <figure><img src="img/clockingIn.jpg" alt="The Lobby: reception desk, elevator, company emblem and the shift countdown"></figure>
+        <div class="txt"><div class="num">L</div><h3>The Lobby</h3><p>Where the shift starts. The countdown runs, chat types <code>!clockin</code>, and each person walks in as their own little employee.</p></div>
+      </article>
+      <article class="floor">
+        <figure><img src="img/accounting.jpg" alt="Accounting: the Wheel of Performance Review, the pending reviews board and the Expense-O-Matic"></figure>
+        <div class="txt"><div class="num">4</div><h3>Accounting</h3><p>The games floor. The Wheel of Performance Review, the Expense-O-Matic, and budget meetings where chat crowdfunds a challenge for me.</p></div>
+      </article>
+      <article class="floor">
+        <figure><img src="img/onBreak.jpg" alt="The Break Room: kitchen counter, fridge, coffee maker and cafe tables"></figure>
+        <div class="txt"><div class="num">9</div><h3>The Break Room</h3><p>Just chatting, coffee, and the be-right-back screen. Somebody keeps microwaving fish.</p></div>
+      </article>
+      <article class="floor">
+        <figure><img src="img/trailer-floor.jpg" alt="The Floor: gameplay on the big screen with chat's employees sitting at their desks"></figure>
+        <div class="txt"><div class="num">10</div><h3>The Floor</h3><p>Gameplay. The game runs on the big office screen while chat sits at their desks and reacts with speech bubbles.</p></div>
+      </article>
+      <article class="floor">
+        <figure><img src="img/boardRoom.jpg" alt="The Board Room: long meeting table, presentation screen and whiteboard"></figure>
+        <div class="txt"><div class="num">11</div><h3>The Board Room</h3><p>Meetings, watch-alongs and anything I share on the big screen. Subs and VIPs get the good chairs.</p></div>
+      </article>
+      <article class="floor">
+        <figure><img src="img/clockingIn.jpg" alt="The Lobby after hours" style="filter:brightness(.55) saturate(.8)"></figure>
+        <div class="txt"><div class="num">L</div><h3>After Hours</h3><p>When the office closes, the stream wraps up by itself: raid out or say goodnight and the lights go off.</p></div>
+      </article>
+    </div>
+    <div class="roof"><div class="num">13</div><p><b>The Roof</b> is where we clock out together: the closing bell rings, the credits roll, and everyone who worked the shift gets their dividend.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Employee handbook</div>
+    <h2 style="margin-top:10px">Chat runs the office</h2>
+    <div class="perks">
+      <div class="perk"><h3>Decoy Dollars</h3><p>The office's own money, earned just by hanging out. It works in Discord too, so your wallet follows you.</p></div>
+      <div class="perk"><h3>Performance Review</h3><p>Spin the wheel and give me a challenge: push-ups, a jingle, an accent. Never anything that ruins the game.</p></div>
+      <div class="perk"><h3>Budget Meeting</h3><p>A proposal pops up and chat chips in with <code>!fund</code>. Fully funded means I do it on camera. Not funded, everyone gets refunded.</p></div>
+      <div class="perk"><h3>Office Disputes</h3><p><code>!dispute @name</code> challenges a coworker to a stapler quick draw, a reply-all race or a swivel chair race.</p></div>
+      <div class="perk"><h3>Expense-O-Matic</h3><p>A capsule machine full of office junk. Pull with <code>!expense</code> and keep what you get in your <code>!binder</code>.</p></div>
+      <div class="perk"><h3>Your own employee</h3><p>Design your look with <code>!look</code> or the <a href="https://troythedecoyx.github.io/character-creator/" target="_blank" rel="noopener">character creator</a>, then walk around the office in it.</p></div>
+      <div class="perk"><h3>Channel point rewards</h3><p>Call a fire drill, make a PA announcement, ask for a promotion, or call an all-hands where everyone who shows up gets paid.</p></div>
+      <div class="perk"><h3>The DCOY stock</h3><p>The company stock moves with the stream. Trade it, or <code>!bet</code> on how my game goes.</p></div>
+      <div class="perk"><h3>Hostile takeovers</h3><p>Raids arrive as a takeover: the raiders pour out of the elevator and get paid for the trouble.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap hood">
+    <div>
+      <div class="eyebrow">Under the hood</div>
+      <h2 style="margin-top:10px">DecoyOS</h2>
+      <p style="margin-top:14px;max-width:60ch">None of this is an overlay pack. DecoyOS is a custom program I run next to my streaming software. It draws every room live, listens to Twitch and Discord, and decides what happens on screen.</p>
+      <dl class="spec">
+        <div><dt>Rooms</dt><dd>Drawn live in code, with office furniture rendered from 3D models</dd></div>
+        <div><dt>Chatters</dt><dd>Each person who talks shows up as a character, in their saved outfit, with speech bubbles</dd></div>
+        <div><dt>The CEO</dt><dd>My PNGTuber, mouth synced to my mic. For challenges he drops out and a camera robot rolls in with my real webcam</dd></div>
+        <div><dt>Scenes</dt><dd>Elevator rides between floors, a lockdown shutter for emergencies, and the stream ends itself after a raid</dd></div>
+        <div><dt>Vertical</dt><dd>A second, tall version of the office for TikTok and phone viewers, running alongside the main one</dd></div>
+        <div><dt>Plumbing</dt><dd>Meld Studio captures it, Streamer.bot passes along Twitch events, and my Discord bot DecoyBotX runs the bank</dd></div>
+        <div><dt>Control</dt><dd>One control window and a Stream Deck, so I can keep playing while it all runs</dd></div>
+      </dl>
+    </div>
+    <div>
+      <div class="vertical"><img src="img/vertical.jpg" alt="The vertical stage: floor sign, status screen, the CEO at his desk, a new hire card and a budget meeting over the office chat board"></div>
+      <p class="cap">The vertical stage during a test run: a new-hire alert and a budget meeting.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap visit">
+    <div class="eyebrow">Visitor pass</div>
+    <h2>Come by the office</h2>
+    <p style="max-width:58ch;color:#d8d2f5">Pull up a chair, say hello, and clock in. If you'd like to collab, raid, or borrow an idea for your own stream, message me on Discord.</p>
+    <div class="links">
+      <a href="https://www.twitch.tv/troythedecoyx" target="_blank" rel="noopener"><b>Twitch</b><span>twitch.tv/troythedecoyx</span></a>
+      <a href="https://discord.gg/Mp9FaPXAgq" target="_blank" rel="noopener"><b>Discord</b><span>discord.gg/Mp9FaPXAgq</span></a>
+      <a href="https://linktr.ee/troythedecoyx" target="_blank" rel="noopener"><b>All links</b><span>linktr.ee/troythedecoyx</span></a>
+      <a href="https://troythedecoyx.github.io/character-creator/" target="_blank" rel="noopener"><b>Make a character</b><span>The character creator</span></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Deception Industries is TroyTheDecoyX's stream. PNGTuber art by vescuccii.</div></footer>
+</body></html>
