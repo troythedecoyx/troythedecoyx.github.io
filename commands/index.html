@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Employee Handbook · Deception Industries</title>
+<meta name="description" content="Every chat command, channel point reward and link for TroyTheDecoyX's stream.">
+<meta property="og:title" content="Employee Handbook · Deception Industries">
+<meta property="og:description" content="Every chat command, channel point reward and link for TroyTheDecoyX's stream.">
+<meta property="og:image" content="https://troythedecoyx.github.io/press-kit/img/trailer-thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Audiowide&family=Exo+2:wght@500;700;800;900&display=swap">
+<style>
+/* the employee handbook: one long page of command cards, grouped like a staff manual */
+:root {
+  --ink: #171621; --deep: #413e68; --mid: #817bce; --lilac: #c7b9ff; --pale: #f4f2ff; --gold: #f5b82e; --panel: #1f1d2e; --soft: #d8d2f5;
+  --display: 'Audiowide', 'Exo 2', system-ui, sans-serif;
+  --body: 'Exo 2', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--pale); font-family: var(--body); font-size: 17px; line-height: 1.5; font-weight: 500; }
+a { color: var(--lilac); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2 { font-family: var(--display); font-weight: 400; margin: 0; letter-spacing: 0.02em; text-wrap: balance; }
+.eyebrow { font-family: var(--display); font-size: 0.76rem; letter-spacing: 0.3em; color: var(--mid); text-transform: uppercase; }
+header { padding-block: 44px 28px; border-bottom: 2px solid var(--deep); background: radial-gradient(120% 90% at 85% 0%, #2a2740 0%, var(--ink) 65%); }
+header h1 { font-size: clamp(2rem, 5.5vw, 3.2rem); margin-block: 10px 10px; }
+header p { color: var(--soft); max-width: 60ch; margin: 0; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+nav a { text-decoration: none; color: var(--pale); border: 2px solid var(--deep); border-radius: 999px; padding: 5px 13px; font-weight: 800; font-size: 0.9rem; }
+nav a:hover { border-color: var(--lilac); }
+section { padding-block: 34px; border-bottom: 2px solid var(--deep); }
+section > .wrap > p.lead { color: var(--soft); margin: 8px 0 18px; max-width: 64ch; }
+h2 { font-size: 1.45rem; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.cmd { background: var(--panel); border: 2px solid var(--deep); border-radius: 14px; padding: 13px 15px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.cmd .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+code { font-family: var(--body); font-weight: 900; color: var(--ink); background: var(--lilac); border-radius: 7px; padding: 2px 9px; font-size: 0.98rem; white-space: nowrap; }
+.price { font-family: var(--display); font-size: 0.78rem; letter-spacing: 0.08em; color: var(--gold); }
+.cmd p { margin: 0; color: var(--soft); }
+.cmd .eg { font-size: 0.88rem; color: var(--mid); overflow-wrap: anywhere; }
+.copy { margin-left: auto; background: none; border: 2px solid var(--deep); color: var(--mid); border-radius: 8px; font: 800 0.75rem var(--body); padding: 2px 8px; cursor: pointer; }
+.copy:hover { color: var(--pale); border-color: var(--lilac); }
+table { width: 100%; border-collapse: collapse; margin-top: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--deep); }
+th { font-family: var(--display); font-weight: 400; font-size: 0.75rem; letter-spacing: 0.16em; color: var(--mid); }
+td:last-child { text-align: right; color: var(--gold); font-weight: 800; white-space: nowrap; }
+.tablewrap { overflow-x: auto; }
+.links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.links a { display: grid; gap: 2px; padding: 14px 16px; border: 2px solid var(--deep); border-radius: 14px; text-decoration: none; color: var(--pale); background: var(--panel); min-width: 0; }
+.links a b { font-family: var(--display); font-weight: 400; letter-spacing: 0.05em; }
+.links a span { color: var(--mid); font-size: 0.88rem; overflow-wrap: anywhere; }
+.links a:hover { border-color: var(--lilac); }
+.note { margin-top: 14px; color: var(--mid); font-size: 0.92rem; }
+footer { padding-block: 24px 40px; color: var(--mid); font-size: 0.88rem; }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .links { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 460px) { .links { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Deception Industries · TroyTheDecoyX</div>
+    <h1>Employee Handbook</h1>
+    <p>Everything you can do in the office. Type these in Twitch chat while the stream is on. Decoy Dollars are just for fun: you earn them by hanging out, and they work in the Discord too.</p>
+    <nav aria-label="Sections">
+      <a href="#start">Start here</a><a href="#money">Decoy Dollars</a><a href="#shop">The shop</a><a href="#games">Games</a><a href="#office">Office life</a><a href="#events">When something's happening</a><a href="#points">Channel points</a><a href="#links">Links</a>
+    </nav>
+  </div>
+</header>
+
+<section id="start"><div class="wrap">
+  <h2>Start here</h2>
+  <p class="lead">Your first day takes about ten seconds.</p>
+  <div class="grid">
+    <div class="cmd"><div class="top"><code>!clockin</code></div><p>Say hi and start your shift. You walk in as your own little employee and start earning Decoy Dollars.</p></div>
+    <div class="cmd"><div class="top"><code>!look &lt;outfit&gt;</code></div><p>Dress your character. Mix hair, clothes, colours and accessories, or try <b>!look random</b>. Easiest way: build it in the <a href="https://troythedecoyx.github.io/character-creator/" target="_blank" rel="noopener">character creator</a> and paste the command it gives you.</p><p class="eg">e.g. !look hoodie shorts beard hair black</p></div>
+    <div class="cmd"><div class="top"><code>!pronouns &lt;yours&gt;</code></div><p>Shows on your name tag.</p><p class="eg">e.g. !pronouns they/them</p></div>
+    <div class="cmd"><div class="top"><code>!commands</code></div><p>Links back to this page.</p></div>
+  </div>
+</div></section>
+
+<section id="money"><div class="wrap">
+  <h2>Decoy Dollars</h2>
+  <p class="lead">The office's own money. Nothing here costs real money.</p>
+  <div class="grid">
+    <div class="cmd"><div class="top"><code>!balance</code></div><p>Your wallet, your DCOY shares and your net worth.</p></div>
+    <div class="cmd"><div class="top"><code>!richest</code></div><p>The top earners in the office.</p></div>
+    <div class="cmd"><div class="top"><code>!market</code></div><p>The DCOY stock price. It moves with the stream.</p></div>
+    <div class="cmd"><div class="top"><code>!buy &lt;shares&gt;</code> <code>!sell &lt;shares&gt;</code></div><p>Trade DCOY while the market is open (it opens in the Board Room). Shareholders can get a dividend at the end of the stream.</p></div>
+    <div class="cmd"><div class="top"><code>!bet yes &lt;$&gt;</code> <code>!bet no &lt;$&gt;</code></div><p>Bet on how my game goes when a bet is open.</p></div>
+    <div class="cmd"><div class="top"><code>!link &lt;code&gt;</code></div><p>Connect your Discord. Press "Link my Twitch" in #time-clock on the Discord, then type the code here. One employee, one wallet.</p></div>
+  </div>
+</div></section>
+
+<section id="shop"><div class="wrap">
+  <h2>The shop</h2>
+  <p class="lead"><code>!shop</code> lists everything, <code>!get &lt;item&gt;</code> buys it. Then <code>!wear &lt;item&gt;</code> puts on an accessory, <code>!sound &lt;item&gt;</code> picks your walk-in sound, and <code>!title &lt;text&gt;</code> sets your custom title (24 letters).</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Item</th><th>Type to buy</th><th>What it is</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>Party hat</td><td><code>!get partyhat</code></td><td>Something to wear</td><td>$250</td></tr>
+      <tr><td>Sunglasses</td><td><code>!get sunglasses</code></td><td>Something to wear</td><td>$300</td></tr>
+      <tr><td>Headphones</td><td><code>!get headphones</code></td><td>Something to wear</td><td>$400</td></tr>
+      <tr><td>Crown</td><td><code>!get crown</code></td><td>Something to wear</td><td>$2,500</td></tr>
+      <tr><td>Fanfare</td><td><code>!get fanfare</code></td><td>Walk-in sound</td><td>$500</td></tr>
+      <tr><td>Airhorn</td><td><code>!get airhorn</code></td><td>Walk-in sound</td><td>$500</td></tr>
+      <tr><td>Kazoo</td><td><code>!get kazoo</code></td><td>Walk-in sound</td><td>$500</td></tr>
+      <tr><td>Desk plant</td><td><code>!get plant</code></td><td>For your desk on the Floor</td><td>$200</td></tr>
+      <tr><td>Desk trophy</td><td><code>!get trophy</code></td><td>For your desk on the Floor</td><td>$1,000</td></tr>
+      <tr><td>Desk cat</td><td><code>!get cat</code></td><td>For your desk on the Floor</td><td>$1,500</td></tr>
+      <tr><td>Gold name tag</td><td><code>!get goldtag</code></td><td>A shiny name tag</td><td>$750</td></tr>
+      <tr><td>Custom title</td><td><code>!get title</code></td><td>Then <b>!title</b> to write it</td><td>$1,000</td></tr>
+      <tr><td>VIP desk</td><td><code>!lease</code></td><td>A desk on the Floor for 30 minutes</td><td>$100</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="games"><div class="wrap">
+  <h2>Games</h2>
+  <p class="lead">Mostly up on the Accounting floor. None of them mess with my game.</p>
+  <div class="grid">
+    <div class="cmd"><div class="top"><code>!wheel</code><span class="price">$500</span></div><p>Put the CEO up for a performance review. The wheel picks a challenge for me: push-ups, a jingle, an accent and more.</p></div>
+    <div class="cmd"><div class="top"><code>!expense</code><span class="price">$50</span></div><p>Pull from the Expense-O-Matic and get a random piece of office junk. Collect all 12.</p></div>
+    <div class="cmd"><div class="top"><code>!binder</code></div><p>See your Expense-O-Matic collection.</p></div>
+    <div class="cmd"><div class="top"><code>!dispute @name &lt;$&gt;</code><span class="price">$1 to $500</span></div><p>Challenge a coworker to a friendly showdown: a stapler quick draw, a reply-all race or a swivel chair race. Winner takes the pot.</p></div>
+    <div class="cmd"><div class="top"><code>!fund &lt;$&gt;</code></div><p>Chip in during a Budget Meeting. If chat fully funds the proposal, I do it on camera. If not, everyone gets their money back.</p></div>
+  </div>
+</div></section>
+
+<section id="office"><div class="wrap">
+  <h2>Office life</h2>
+  <div class="grid">
+    <div class="cmd"><div class="top"><code>!complain &lt;text&gt;</code></div><p>Let HR know how you really feel. It goes on the complaints board.</p></div>
+    <div class="cmd"><div class="top"><code>!raid &lt;channel&gt;</code></div><p>Suggest someone for me to raid at the end of the stream.</p></div>
+    <div class="cmd"><div class="top"><code>!video &lt;link&gt;</code></div><p>Suggest a video or clip for the Board Room screen. I pick what plays.</p></div>
+    <div class="cmd"><div class="top"><code>!clockout</code></div><p>Wave goodbye and take the elevator home.</p></div>
+  </div>
+</div></section>
+
+<section id="events"><div class="wrap">
+  <h2>When something's happening</h2>
+  <p class="lead">These only work while the PA is calling for them.</p>
+  <div class="grid">
+    <div class="cmd"><div class="top"><code>!approve</code> <code>!deny</code></div><p>Vote on someone's promotion request.</p></div>
+    <div class="cmd"><div class="top"><code>!here</code></div><p>Answer an All-Hands meeting and get paid $25 for showing up.</p></div>
+    <div class="cmd"><div class="top"><code>!exit</code></div><p>Fire drill! The first three out get $50, $30 and $20. The last one out gets written up.</p></div>
+    <div class="cmd"><div class="top"><code>!staple</code></div><p>Stapler quick draw (in a dispute): wait for STAPLE! and be first. Too early jams.</p></div>
+  </div>
+</div></section>
+
+<section id="points"><div class="wrap">
+  <h2>Channel points</h2>
+  <p class="lead">Every reward does something on screen.</p>
+  <div class="grid">
+    <div class="cmd"><div class="top"><code>Performance Review</code></div><p>Spin the wheel and give me a challenge.</p></div>
+    <div class="cmd"><div class="top"><code>Ask for a Promotion</code></div><p>Chat votes on your career move. Approved means one step up the title ladder, kept across streams.</p></div>
+    <div class="cmd"><div class="top"><code>Call an All-Hands</code></div><p>Everyone who answers with !here gets meeting pay.</p></div>
+    <div class="cmd"><div class="top"><code>Fire Drill</code></div><p>Race chat to the exit with !exit.</p></div>
+    <div class="cmd"><div class="top"><code>PA Announcement</code></div><p>Say something over the office speakers.</p></div>
+    <div class="cmd"><div class="top"><code>Shred a Document</code></div><p>Feed something into the shredder.</p></div>
+    <div class="cmd"><div class="top"><code>File an Expense Report</code></div><p>A free pull from the Expense-O-Matic.</p></div>
+    <div class="cmd"><div class="top"><code>Coffee for the CEO</code></div><p>Order me a coffee. I don't get to pick what it is.</p></div>
+    <div class="cmd"><div class="top"><code>Water Cooler Break</code></div><p>Remind me to drink water.</p></div>
+    <div class="cmd"><div class="top"><code>Look Busy</code></div><p>Everyone in the office pretends to work.</p></div>
+  </div>
+  <p class="note">Rewards are switched off while the stream is offline.</p>
+</div></section>
+
+<section id="links"><div class="wrap">
+  <h2>Links</h2>
+  <div class="links">
+    <a href="https://www.twitch.tv/troythedecoyx" target="_blank" rel="noopener"><b>Twitch</b><span>twitch.tv/troythedecoyx</span></a>
+    <a href="https://discord.gg/Mp9FaPXAgq" target="_blank" rel="noopener"><b>Discord</b><span>The break room between streams</span></a>
+    <a href="https://linktr.ee/troythedecoyx" target="_blank" rel="noopener"><b>All my links</b><span>linktr.ee/troythedecoyx</span></a>
+    <a href="https://troythedecoyx.github.io/character-creator/" target="_blank" rel="noopener"><b>Character creator</b><span>Build your !look</span></a>
+    <a href="https://troythedecoyx.github.io/press-kit/" target="_blank" rel="noopener"><b>Press kit</b><span>The office, explained</span></a>
+    <a href="https://throne.com/troythedecoyx" target="_blank" rel="noopener"><b>Wishlist</b><span>If you'd like to support the stream</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Community first, chaos second. Be kind, keep it spoiler-free, and trust the mods.</div></footer>
+<script>
+// a copy button on every command card
+for (const card of document.querySelectorAll('.cmd')) {
+  const first = card.querySelector('code');
+  if (!first || !first.textContent.startsWith('!')) continue;
+  const b = document.createElement('button');
+  b.className = 'copy'; b.type = 'button'; b.textContent = 'Copy';
+  const text = first.textContent.replace(/\s*<[^>]*>\s*/g, ' ').trim();
+  b.setAttribute('aria-label', 'Copy ' + text);
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; }
+    catch { const r = document.createRange(); r.selectNodeContents(first); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1400);
+  });
+  card.querySelector('.top').appendChild(b);
+}
+</script>
+</body>
+</html>
