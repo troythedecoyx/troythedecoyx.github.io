@@ -60,7 +60,7 @@ section + section { border-top: 2px solid var(--deep); }
 .floor figure { margin: 0; aspect-ratio: 16 / 9; max-width: 100%; border-bottom: 4px solid var(--pale); }
 .floor figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .floor .txt { padding: 16px 18px 18px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: start; }
-.num { grid-row: span 2; width: 54px; height: 54px; border-radius: 12px; background: var(--ink); border: 3px solid var(--deep); color: var(--gold); font-family: var(--display); font-size: 1.6rem; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+.num { grid-row: span 2; flex: none; width: 54px; height: 54px; border-radius: 12px; background: var(--ink); border: 3px solid var(--deep); color: var(--gold); font-family: var(--display); font-size: 1.6rem; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
 .floor p { color: #d8d2f5; }
 .roof { margin-top: 22px; display: flex; gap: 14px; align-items: center; border: 3px dashed var(--deep); border-radius: 16px; padding: 14px 18px; }
 .roof p { color: #d8d2f5; }
@@ -159,31 +159,31 @@ footer { padding-block: 28px 40px; color: var(--mid); font-size: 0.88rem; border
     </div>
     <div class="floors">
       <article class="floor">
-        <figure><img src="img/clockingIn.jpg" alt="The Lobby: the elevator, two waiting benches, the cactus and the company emblem on the big screen"></figure>
+        <figure><img src="img/clockingIn.jpg?v=2" alt="The Lobby: chat's employees waiting by the elevator under the company emblem, with the shift countdown running"></figure>
         <div class="txt"><div class="num">L</div><h3>The Lobby</h3><p>Where the shift starts. The countdown runs, chat types <code>!clockin</code>, and each person walks in as their own little employee. Clock in on time enough and you end up as Employee of the Month, framed on the lobby wall.</p></div>
       </article>
       <article class="floor">
-        <figure><img src="img/accounting.jpg" alt="Accounting: the Wheel of Performance Review, the pending reviews board and the Expense-O-Matic"></figure>
+        <figure><img src="img/accounting.jpg?v=2" alt="Accounting: the Wheel of Performance Review, the review key on the wall and a crowd of chat's employees"></figure>
         <div class="txt"><div class="num">4</div><h3>Accounting</h3><p>The games floor. The Wheel of Performance Review, expense reports, and budget meetings where chat crowdfunds a challenge for me.</p></div>
       </article>
       <article class="floor">
-        <figure><img src="img/onBreak.jpg" alt="The Break Room: kitchen counter, fridge, coffee maker and cafe tables"></figure>
+        <figure><img src="img/onBreak.jpg?v=2" alt="The Break Room: green kitchen, a fridge covered in notes, and chat sitting around the table"></figure>
         <div class="txt"><div class="num">9</div><h3>The Break Room</h3><p>Just chatting, coffee, and the be-right-back screen. Somebody keeps microwaving fish.</p></div>
       </article>
       <article class="floor">
-        <figure><img src="img/trailer-floor.jpg" alt="The Floor: gameplay on the big screen with chat's employees sitting at their desks"></figure>
+        <figure><img src="img/onTheFloor.jpg?v=2" alt="The Floor: gameplay on the big screen while chat's employees react behind the VIP desks"></figure>
         <div class="txt"><div class="num">10</div><h3>The Floor</h3><p>Gameplay. The game runs on the big office screen while chat sits at their desks and reacts with speech bubbles.</p></div>
       </article>
       <article class="floor">
-        <figure><img src="img/boardRoom.jpg" alt="The Board Room: long meeting table, presentation screen and whiteboard"></figure>
+        <figure><img src="img/boardRoom.jpg?v=2" alt="The Board Room: chat seated around the long meeting table under the big screen"></figure>
         <div class="txt"><div class="num">11</div><h3>The Board Room</h3><p>Meetings, watch-alongs and anything I share on the big screen. Subs and VIPs get the good chairs.</p></div>
       </article>
       <article class="floor">
-        <figure><img src="img/clockingIn.jpg" alt="The Lobby after hours" style="filter:brightness(.55) saturate(.8)"></figure>
-        <div class="txt"><div class="num">L</div><h3>After Hours</h3><p>When the office closes, the stream wraps up by itself: raid out or say goodnight and the lights go off.</p></div>
+        <figure><img src="img/clockingOut.jpg?v=2" alt="The Roof at sunset: the shift report billboard, the skyline and everyone punching out"></figure>
+        <div class="txt"><div class="num">13</div><h3>The Roof</h3><p>Where we clock out together at sunset. The shift report goes up, the credits roll, and everyone who worked the shift gets their dividend.</p></div>
       </article>
     </div>
-    <div class="roof"><div class="num">13</div><p><b>The Roof</b> is where we clock out together: the closing bell rings, the credits roll, and everyone who worked the shift gets their dividend.</p></div>
+    <div class="roof"><div class="num">L</div><p><b>Office Closed:</b> after the roof, we raid out or say goodnight, the lobby lights go off, and the stream wraps up by itself.</p></div>
   </div>
 </section>
 
@@ -195,12 +195,12 @@ footer { padding-block: 28px 40px; color: var(--mid); font-size: 0.88rem; border
       <div class="perk"><h3>Decoy Dollars</h3><p>The office's own money, earned just by hanging out. It works in Discord too, so your wallet follows you.</p></div>
       <div class="perk"><h3>Performance Review</h3><p>Spin the wheel and give me a challenge: push-ups, a jingle, an accent. Never anything that ruins the game.</p></div>
       <div class="perk"><h3>Budget Meeting</h3><p>A proposal pops up and chat chips in with <code>!fund</code>. Fully funded means I do it on camera. Not funded, everyone gets refunded.</p></div>
-      <div class="perk"><h3>Office Disputes</h3><p><code>!dispute @name</code> challenges a coworker to Overtime: keep taking shifts, and closest to 40 hours without going over wins the pot.</p></div>
+      <div class="perk"><h3>Office Disputes</h3><p><code>!dispute @name</code> challenges a coworker to Overtime: keep taking shifts, <code>!more</code> or <code>!stop</code>, and closest to 40 hours without going over wins the pot.</p></div>
       <div class="perk"><h3>Expense reports</h3><p>DecoyBotX spins a reel of office junk. Type <code>!expense</code> and keep what it lands on in your <code>!binder</code>.</p></div>
       <div class="perk"><h3>Your own employee</h3><p>Design your look with <code>!look</code> or the <a href="https://troythedecoyx.github.io/character-creator/" target="_blank" rel="noopener">character creator</a>, then walk around the office in it.</p></div>
       <div class="perk"><h3>Channel point rewards</h3><p>Call a fire drill, make a PA announcement, ask for a promotion, or call an all-hands where everyone who shows up gets paid.</p></div>
       <div class="perk"><h3>The DCOY stock</h3><p>The company stock moves with the stream. Trade it, or <code>!bet</code> on how my game goes.</p></div>
-      <div class="perk"><h3>Hostile takeovers</h3><p>A raid sets off a red alert: sirens spin, a HOSTILE TAKEOVER sign drops from the ceiling with who's raiding and how many came along, and every raider gets a VISITOR badge and paid for the trouble.</p></div>
+      <div class="perk"><h3>Hostile takeovers</h3><p>A raid sets off a red alert: the lights drop, the alarm goes, and emergency tape whips across the screen before the wall shows who's raiding and how many came along. Every raider gets a VISITOR badge and paid for the trouble.</p></div>
     </div>
   </div>
 </section>
@@ -212,9 +212,10 @@ footer { padding-block: 28px 40px; color: var(--mid); font-size: 0.88rem; border
       <h2 style="margin-top:10px">DecoyOS</h2>
       <p style="margin-top:14px;max-width:60ch">None of this is an overlay pack. DecoyOS is a custom program I run next to my streaming software. It draws every room live, listens to Twitch and Discord, and decides what happens on screen.</p>
       <dl class="spec">
-        <div><dt>Rooms</dt><dd>Drawn live in code, with office furniture rendered from 3D models</dd></div>
+        <div><dt>Rooms</dt><dd>Seven of them, all drawn live in code, with memos, posters and a stock price that change as we go</dd></div>
         <div><dt>Chatters</dt><dd>Each person who talks shows up as a character, in their saved outfit, with speech bubbles</dd></div>
-        <div><dt>The CEO</dt><dd>My PNGTuber, mouth synced to my mic. For challenges he drops out and a camera robot rolls in with my real webcam</dd></div>
+        <div><dt>The bots</dt><dd>DecoyBotX is the office computer, and it leans in to talk. The purple one runs the place, the orange one is HR and welcomes new hires, and the green one takes the bets</dd></div>
+        <div><dt>The CEO</dt><dd>My PNGTuber, mouth synced to my mic. For challenges he drops out and a blue camera robot rolls in with my real webcam</dd></div>
         <div><dt>Scenes</dt><dd>Elevator rides between floors, a lockdown shutter for emergencies, and the stream ends itself after a raid</dd></div>
         <div><dt>Vertical</dt><dd>A second, tall version of the office for TikTok and phone viewers, running alongside the main one</dd></div>
         <div><dt>Plumbing</dt><dd>Meld Studio captures it, Streamer.bot passes along Twitch events, and my Discord bot DecoyBotX runs the bank</dd></div>
@@ -222,8 +223,8 @@ footer { padding-block: 28px 40px; color: var(--mid); font-size: 0.88rem; border
       </dl>
     </div>
     <div>
-      <div class="vertical"><img src="img/vertical.jpg" alt="The vertical stage: floor sign, status screen, the CEO at his desk, a new hire card and a budget meeting over the office chat board"></div>
-      <p class="cap">The vertical stage during a test run: a new-hire alert and a budget meeting.</p>
+      <div class="vertical"><img src="img/vertical.jpg?v=2" alt="The vertical stage on the Floor: the game on the wall above the elevator, the directory and the CEO at his desk"></div>
+      <p class="cap">The Floor on the vertical stage: the same office, made for phones.</p>
     </div>
   </div>
 </section>

@@ -49,6 +49,8 @@ th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--dee
 th { font-family: var(--display); font-weight: 400; font-size: 0.75rem; letter-spacing: 0.16em; color: var(--mid); }
 td:last-child { text-align: right; color: var(--gold); font-weight: 800; white-space: nowrap; }
 .tablewrap { overflow-x: auto; }
+@media (max-width: 560px) { th:nth-child(3), td:nth-child(3) { display: none; } td small { display: block; color: var(--mid); } th, td { padding-inline: 4px; } }
+@media (min-width: 561px) { td small { display: none; } }
 .links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
 .links a { display: grid; gap: 2px; padding: 14px 16px; border: 2px solid var(--deep); border-radius: 14px; text-decoration: none; color: var(--pale); background: var(--panel); min-width: 0; }
 .links a b { font-family: var(--display); font-weight: 400; letter-spacing: 0.05em; }
@@ -79,7 +81,7 @@ footer { padding-block: 24px 40px; color: var(--mid); font-size: 0.88rem; }
     <div class="cmd"><div class="top"><code>!clockin</code></div><p>Say hi and start your shift. You walk in as your own little employee and get $100 for the day, plus a bonus for every day in a row. Clock in on time for the most Employee of the Month points.</p></div>
     <div class="cmd"><div class="top"><code>!look &lt;outfit&gt;</code></div><p>Dress your character. Mix hair, clothes, colours and accessories, or try <b>!look random</b>. Easiest way: build it in the <a href="https://troythedecoyx.github.io/character-creator/" target="_blank" rel="noopener">character creator</a> and paste the command it gives you.</p><p class="eg">e.g. !look hoodie shorts beard hair black</p></div>
     <div class="cmd"><div class="top"><code>!pronouns &lt;yours&gt;</code></div><p>Shows on your name tag.</p><p class="eg">e.g. !pronouns they/them</p></div>
-    <div class="cmd"><div class="top"><code>!commands</code></div><p>Links back to this page. Type a command that isn't here and the office lets you know, and it goes in the suggestion box.</p></div>
+    <div class="cmd"><div class="top"><code>!commands</code></div><p>Links back to this page. Type a command that isn't here and the office lets you know, and it goes in the suggestion box. <b>!discord</b> and <b>!socials</b> bring you here too.</p></div>
   </div>
 </div></section>
 
@@ -103,19 +105,19 @@ footer { padding-block: 24px 40px; color: var(--mid); font-size: 0.88rem; }
   <div class="tablewrap"><table>
     <thead><tr><th>Item</th><th>Type to buy</th><th>What it is</th><th>Price</th></tr></thead>
     <tbody>
-      <tr><td>Party hat</td><td><code>!get partyhat</code></td><td>Something to wear</td><td>$250</td></tr>
-      <tr><td>Sunglasses</td><td><code>!get sunglasses</code></td><td>Something to wear</td><td>$300</td></tr>
-      <tr><td>Headphones</td><td><code>!get headphones</code></td><td>Something to wear</td><td>$400</td></tr>
-      <tr><td>Crown</td><td><code>!get crown</code></td><td>Something to wear</td><td>$2,500</td></tr>
-      <tr><td>Fanfare</td><td><code>!get fanfare</code></td><td>Walk-in sound</td><td>$500</td></tr>
-      <tr><td>Airhorn</td><td><code>!get airhorn</code></td><td>Walk-in sound</td><td>$500</td></tr>
-      <tr><td>Kazoo</td><td><code>!get kazoo</code></td><td>Walk-in sound</td><td>$500</td></tr>
-      <tr><td>Desk plant</td><td><code>!get plant</code></td><td>For your desk on the Floor</td><td>$200</td></tr>
-      <tr><td>Desk trophy</td><td><code>!get trophy</code></td><td>For your desk on the Floor</td><td>$1,000</td></tr>
-      <tr><td>Desk cat</td><td><code>!get cat</code></td><td>For your desk on the Floor</td><td>$1,500</td></tr>
-      <tr><td>Gold name tag</td><td><code>!get goldtag</code></td><td>A shiny name tag</td><td>$750</td></tr>
-      <tr><td>Custom title</td><td><code>!get title</code></td><td>Then <b>!title</b> to write it</td><td>$1,000</td></tr>
-      <tr><td>VIP desk</td><td><code>!lease</code></td><td>A desk on the Floor for 30 minutes</td><td>$100</td></tr>
+      <tr><td>Party hat<small>Something to wear</small></td><td><code>!get partyhat</code></td><td>Something to wear</td><td>$250</td></tr>
+      <tr><td>Sunglasses<small>Something to wear</small></td><td><code>!get sunglasses</code></td><td>Something to wear</td><td>$300</td></tr>
+      <tr><td>Headphones<small>Something to wear</small></td><td><code>!get headphones</code></td><td>Something to wear</td><td>$400</td></tr>
+      <tr><td>Crown<small>Something to wear</small></td><td><code>!get crown</code></td><td>Something to wear</td><td>$2,500</td></tr>
+      <tr><td>Fanfare<small>Walk-in sound</small></td><td><code>!get fanfare</code></td><td>Walk-in sound</td><td>$500</td></tr>
+      <tr><td>Airhorn<small>Walk-in sound</small></td><td><code>!get airhorn</code></td><td>Walk-in sound</td><td>$500</td></tr>
+      <tr><td>Kazoo<small>Walk-in sound</small></td><td><code>!get kazoo</code></td><td>Walk-in sound</td><td>$500</td></tr>
+      <tr><td>Desk plant<small>For your desk on the Floor</small></td><td><code>!get plant</code></td><td>For your desk on the Floor</td><td>$200</td></tr>
+      <tr><td>Desk trophy<small>For your desk on the Floor</small></td><td><code>!get trophy</code></td><td>For your desk on the Floor</td><td>$1,000</td></tr>
+      <tr><td>Desk cat<small>For your desk on the Floor</small></td><td><code>!get cat</code></td><td>For your desk on the Floor</td><td>$1,500</td></tr>
+      <tr><td>Gold name tag<small>A shiny name tag</small></td><td><code>!get goldtag</code></td><td>A shiny name tag</td><td>$750</td></tr>
+      <tr><td>Custom title<small>Then <b>!title</b> to write it</small></td><td><code>!get title</code></td><td>Then <b>!title</b> to write it</td><td>$1,000</td></tr>
+      <tr><td>VIP desk<small>A desk on the Floor for 30 minutes</small></td><td><code>!lease</code></td><td>A desk on the Floor for 30 minutes</td><td>$100</td></tr>
     </tbody>
   </table></div>
 </div></section>
