@@ -56,6 +56,7 @@ td:last-child { text-align: right; color: var(--gold); font-weight: 800; white-s
 .links a b { font-family: var(--display); font-weight: 400; letter-spacing: 0.05em; }
 .links a span { color: var(--mid); font-size: 0.88rem; overflow-wrap: anywhere; }
 .links a:hover { border-color: var(--lilac); }
+.cmd .yours { display: block; font-size: 0.8rem; color: var(--mid); font-weight: 700; letter-spacing: 0.04em; }
 .note { margin-top: 14px; color: var(--mid); font-size: 0.92rem; }
 footer { padding-block: 24px 40px; color: var(--mid); font-size: 0.88rem; }
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .links { grid-template-columns: 1fr 1fr; } }
@@ -69,10 +70,35 @@ footer { padding-block: 24px 40px; color: var(--mid); font-size: 0.88rem; }
     <h1>Employee Handbook</h1>
     <p>Everything you can do in the office. Type these in Twitch chat while the stream is on. Decoy Dollars are just for fun: you earn them by hanging out, and they work in the Discord too.</p>
     <nav aria-label="Sections">
-      <a href="#start">Start here</a><a href="#money">Decoy Dollars</a><a href="#shop">The shop</a><a href="#games">Games</a><a href="#office">Office life</a><a href="#events">When something's happening</a><a href="#points">Channel points</a><a href="#links">Links</a>
+      <a href="#shifts">Next shifts</a><a href="#start">Start here</a><a href="#money">Decoy Dollars</a><a href="#shop">The shop</a><a href="#games">Games</a><a href="#office">Office life</a><a href="#events">When something's happening</a><a href="#points">Channel points</a><a href="#links">Links</a>
     </nav>
   </div>
 </header>
+
+<section id="shifts"><div class="wrap">
+  <h2>Next shifts</h2>
+  <!-- shifts:start -->
+  <p class="lead">Times are Troy's, in Central. The <a href="https://www.twitch.tv/troythedecoyx/schedule">live schedule</a> is the one that counts if these ever drift.</p>
+    <div class="grid">
+      <div class="cmd"><div class="top"><code>Tuesday 29 December</code><span class="price"><time datetime="2026-12-30T01:00:00Z" data-end="2026-12-30T05:00:00Z">7:00 PM – 11:00 PM CT</time></span></div><p>One more shift before the new year</p></div>
+      <div class="cmd"><div class="top"><code>Thursday 31 December</code><span class="price"><time datetime="2027-01-01T03:00:00Z" data-end="2027-01-01T07:00:00Z">9:00 PM – 1:00 AM CT</time></span></div><p>New Year's Eve at the office: counting down to midnight</p></div>
+    </div>
+    <script>
+      // show the viewer their own clock too, when it is not Troy's
+      (function () {
+        var zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        if (!zone || zone === 'America/Chicago') return;
+        var clock = new Intl.DateTimeFormat([], { hour: 'numeric', minute: '2-digit', weekday: 'short' });
+        document.querySelectorAll('#shifts time[datetime]').forEach(function (t) {
+          var a = new Date(t.getAttribute('datetime')),
+            b = new Date(t.getAttribute('data-end'));
+          if (isNaN(a) || isNaN(b)) return;
+          t.insertAdjacentHTML('afterend', '<span class="yours">yours: ' + clock.format(a) + ' – ' + clock.format(b) + '</span>');
+        });
+      })();
+    </script>
+  <!-- shifts:end -->
+</div></section>
 
 <section id="start"><div class="wrap">
   <h2>Start here</h2>
