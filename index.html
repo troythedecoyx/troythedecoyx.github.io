@@ -1,1 +1,166 @@
-<!doctype html><meta charset="utf-8"><title>TroyTheDecoyX</title><meta http-equiv="refresh" content="0; url=https://linktr.ee/troythedecoyx"><a href="https://linktr.ee/troythedecoyx">linktr.ee/troythedecoyx</a>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TroyTheDecoyX · Deception Industries</title>
+<meta name="description" content="A variety stream run like an office. Chat clock in as employees, earn Decoy Dollars and run the place. Live on Twitch.">
+<meta property="og:title" content="TroyTheDecoyX · Deception Industries">
+<meta property="og:description" content="A variety stream run like an office. Chat clock in as employees, earn Decoy Dollars and run the place.">
+<meta property="og:image" content="https://troythedecoyx.com/img/onTheFloor.jpg">
+<meta property="og:url" content="https://troythedecoyx.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Audiowide&family=Exo+2:wght@500;700;800;900&display=swap">
+<style>
+/* the front door: the same office the handbook and press kit live in */
+:root {
+  --ink: #171621; --deep: #413e68; --mid: #817bce; --lilac: #c7b9ff; --pale: #f4f2ff; --gold: #f5b82e; --panel: #1f1d2e; --soft: #d8d2f5;
+  --display: 'Audiowide', 'Exo 2', system-ui, sans-serif;
+  --body: 'Exo 2', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--pale); font-family: var(--body); font-size: 17px; line-height: 1.5; font-weight: 500; }
+a { color: var(--lilac); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; letter-spacing: 0.02em; text-wrap: balance; }
+.eyebrow { font-family: var(--display); font-size: 0.76rem; letter-spacing: 0.3em; color: var(--mid); text-transform: uppercase; }
+section { padding-block: 40px; border-bottom: 2px solid var(--deep); }
+h2 { font-size: 1.45rem; }
+p.lead { color: var(--soft); margin: 8px 0 18px; max-width: 64ch; }
+
+/* the hero: the office behind the words, never the words on the edge */
+header { position: relative; overflow: hidden; border-bottom: 2px solid var(--deep); }
+header .shot { position: absolute; inset: -14px; background: url('img/onTheFloor.jpg') center/cover no-repeat; opacity: 0.26; filter: blur(5px) saturate(1.15); }
+header .veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23,22,33,0.88) 0%, rgba(23,22,33,0.82) 42%, rgba(23,22,33,0.93) 78%, var(--ink) 100%); }
+header .wrap { position: relative; padding-block: clamp(56px, 11vw, 104px) clamp(36px, 7vw, 60px); }
+header h1 { font-size: clamp(2.1rem, 6.4vw, 3.9rem); margin-block: 12px 14px; }
+header p { color: var(--soft); max-width: 54ch; margin: 0; font-size: clamp(1rem, 2.4vw, 1.14rem); }
+.cta { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 26px; }
+.cta a { text-decoration: none; font-family: var(--display); font-weight: 400; letter-spacing: 0.06em; border-radius: 999px; padding: 12px 24px; border: 2px solid var(--deep); color: var(--pale); background: var(--panel); }
+.cta a.go { background: var(--lilac); border-color: var(--lilac); color: var(--ink); }
+.cta a:hover { border-color: var(--lilac); }
+.cta a.go:hover { background: var(--pale); border-color: var(--pale); }
+
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.cmd { background: var(--panel); border: 2px solid var(--deep); border-radius: 14px; padding: 13px 15px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.cmd .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+code { font-family: var(--body); font-weight: 900; color: var(--ink); background: var(--lilac); border-radius: 7px; padding: 2px 9px; font-size: 0.98rem; white-space: nowrap; }
+.price { font-family: var(--display); font-size: 0.78rem; letter-spacing: 0.08em; color: var(--gold); }
+.cmd p { margin: 0; color: var(--soft); }
+.cmd .yours { display: block; font-size: 0.8rem; color: var(--mid); font-weight: 700; letter-spacing: 0.04em; }
+
+/* the rooms */
+.rooms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+figure { margin: 0; background: var(--panel); border: 2px solid var(--deep); border-radius: 14px; overflow: hidden; min-width: 0; }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 687; object-fit: cover; }
+figcaption { padding: 11px 14px 13px; color: var(--soft); font-size: 0.92rem; }
+figcaption b { display: block; font-family: var(--display); font-weight: 400; color: var(--pale); letter-spacing: 0.04em; margin-bottom: 2px; }
+
+/* where else to find the office */
+.links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.links a { display: grid; gap: 2px; padding: 14px 16px; border: 2px solid var(--deep); border-radius: 14px; text-decoration: none; color: var(--pale); background: var(--panel); min-width: 0; }
+.links a b { font-family: var(--display); font-weight: 400; letter-spacing: 0.05em; }
+.links a span { color: var(--mid); font-size: 0.88rem; overflow-wrap: anywhere; }
+.links a:hover { border-color: var(--lilac); }
+footer { padding-block: 26px 44px; color: var(--mid); font-size: 0.88rem; }
+footer a { color: var(--mid); }
+@media (max-width: 820px) { .rooms, .links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grid, .rooms, .links { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: no-preference) { .cta a, .links a, figure { transition: border-color 140ms ease, background-color 140ms ease; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="shot" role="presentation"></div>
+  <div class="veil" role="presentation"></div>
+  <div class="wrap">
+    <div class="eyebrow">Deception Industries</div>
+    <h1>TroyTheDecoyX</h1>
+    <p>A variety stream run like an office. You clock in as your own little employee, earn Decoy Dollars for hanging about, and spend them making the day stranger. Everyone gets a desk.</p>
+    <div class="cta">
+      <a class="go" href="https://www.twitch.tv/troythedecoyx">Watch on Twitch</a>
+      <a href="https://discord.gg/Mp9FaPXAgq">Join the Discord</a>
+      <a href="/commands/">Employee Handbook</a>
+    </div>
+  </div>
+</header>
+
+<section id="shifts"><div class="wrap">
+  <h2>Next shifts</h2>
+  <!-- shifts:start -->
+  <p class="lead">Times are Troy's, in Central. The <a href="https://www.twitch.tv/troythedecoyx/schedule">live schedule</a> is the one that counts if these ever drift.</p>
+    <div class="grid">
+      <div class="cmd"><div class="top"><code>Tuesday 29 December</code><span class="price"><time datetime="2026-12-30T01:00:00Z" data-end="2026-12-30T05:00:00Z">7:00 PM – 11:00 PM CT</time></span></div><p>One more shift before the new year</p></div>
+      <div class="cmd"><div class="top"><code>Thursday 31 December</code><span class="price"><time datetime="2027-01-01T03:00:00Z" data-end="2027-01-01T07:00:00Z">9:00 PM – 1:00 AM CT</time></span></div><p>New Year's Eve at the office: counting down to midnight</p></div>
+    </div>
+    <script>
+      // show the viewer their own clock too, when it is not Troy's
+      (function () {
+        var zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        if (!zone || zone === 'America/Chicago') return;
+        var clock = new Intl.DateTimeFormat([], { hour: 'numeric', minute: '2-digit', weekday: 'short' });
+        document.querySelectorAll('#shifts time[datetime]').forEach(function (t) {
+          var a = new Date(t.getAttribute('datetime')),
+            b = new Date(t.getAttribute('data-end'));
+          if (isNaN(a) || isNaN(b)) return;
+          t.insertAdjacentHTML('afterend', '<span class="yours">yours: ' + clock.format(a) + ' – ' + clock.format(b) + '</span>');
+        });
+      })();
+    </script>
+  <!-- shifts:end -->
+</div></section>
+
+<section id="office"><div class="wrap">
+  <h2>What the office looks like</h2>
+  <p class="lead">Four rooms, and chat is in all of them. Everyone who clocks in gets a character on screen, dressed however they like.</p>
+  <div class="rooms">
+    <figure>
+      <img src="img/clockingIn.jpg" width="1280" height="687" loading="lazy" decoding="async" alt="The Lobby: chat's employees waiting by the elevator under the company emblem, with the shift countdown running">
+      <figcaption><b>The Lobby</b>Where the day starts, and where everyone waits for the lift.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/onTheFloor.jpg" width="1280" height="687" loading="lazy" decoding="async" alt="The Floor: gameplay on the big screen while chat's employees react behind the VIP desks">
+      <figcaption><b>The Floor</b>The game goes on the big screen. Everyone watches from their desk.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/accounting.jpg" width="1280" height="687" loading="lazy" decoding="async" alt="Accounting: the Wheel of Performance Review, the review key on the wall and a crowd of chat's employees">
+      <figcaption><b>Accounting</b>Home of the Wheel of Performance Review, which is never good news.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="find"><div class="wrap">
+  <h2>Find the office</h2>
+  <p class="lead">Same company, different floors.</p>
+  <div class="links">
+    <a href="https://www.twitch.tv/troythedecoyx"><b>Twitch</b><span>Live shifts, and where it all happens</span></a>
+    <a href="https://discord.gg/Mp9FaPXAgq"><b>Discord</b><span>The staff room between shifts</span></a>
+    <a href="https://www.youtube.com/@troythedecoyx"><b>YouTube</b><span>Longer cuts and the odd tour</span></a>
+    <a href="https://www.tiktok.com/@troythedecoyx"><b>TikTok</b><span>Short clips, sideways</span></a>
+    <a href="https://www.instagram.com/troythedecoyx"><b>Instagram</b><span>Stills from around the building</span></a>
+    <a href="https://x.com/troythedecoyx"><b>X</b><span>Going-live notices and nonsense</span></a>
+    <a href="https://bsky.app/profile/troythedecoyx.bsky.social"><b>Bluesky</b><span>The same, somewhere quieter</span></a>
+    <a href="https://throne.com/troythedecoyx"><b>Throne</b><span>If you ever fancy sending something</span></a>
+    <a href="https://linktr.ee/troythedecoyx"><b>Everything else</b><span>One list, all of it</span></a>
+  </div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Paperwork</h2>
+  <p class="lead">For anyone who wants the detail.</p>
+  <div class="links">
+    <a href="/commands/"><b>Employee Handbook</b><span>Every command, reward and game in the office</span></a>
+    <a href="/press-kit/"><b>Press kit</b><span>Who this is, what the stream is, and the pictures to use</span></a>
+    <a href="/character-creator/"><b>Character creator</b><span>Build your employee before you clock in</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  Deception Industries is a bit — it's one person streaming on Twitch. Decoy Dollars aren't real money and never will be.
+  <br>Say hello: <a href="https://discord.gg/Mp9FaPXAgq">in the Discord</a>.
+</div></footer>
+</body>
+</html>
