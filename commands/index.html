@@ -78,24 +78,7 @@ footer { padding-block: 24px 40px; color: var(--mid); font-size: 0.88rem; }
 <section id="shifts"><div class="wrap">
   <h2>Next shifts</h2>
   <!-- shifts:start -->
-  <p class="lead">Times are Troy's, in Central. The <a href="https://www.twitch.tv/troythedecoyx/schedule">live schedule</a> is the one that counts if these ever drift.</p>
-    <div class="grid">
-      <div class="cmd"><div class="top"><code>Thursday 31 December</code><span class="price"><time datetime="2027-01-01T03:00:00Z" data-end="2027-01-01T07:00:00Z">9:00 PM – 1:00 AM CT</time></span></div><p>New Year's Eve at the office: counting down to midnight</p></div>
-    </div>
-    <script>
-      // show the viewer their own clock too, when it is not Troy's
-      (function () {
-        var zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-        if (!zone || zone === 'America/Chicago') return;
-        var clock = new Intl.DateTimeFormat([], { hour: 'numeric', minute: '2-digit', weekday: 'short' });
-        document.querySelectorAll('#shifts time[datetime]').forEach(function (t) {
-          var a = new Date(t.getAttribute('datetime')),
-            b = new Date(t.getAttribute('data-end'));
-          if (isNaN(a) || isNaN(b)) return;
-          t.insertAdjacentHTML('afterend', '<span class="yours">yours: ' + clock.format(a) + ' – ' + clock.format(b) + '</span>');
-        });
-      })();
-    </script>
+  <p class="lead">No shifts are on the board right now. The <a href="https://www.twitch.tv/troythedecoyx/schedule">live schedule</a> is always the one that counts.</p>
   <!-- shifts:end -->
 </div></section>
 
